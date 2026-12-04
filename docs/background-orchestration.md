@@ -42,7 +42,10 @@ For delegated work:
    review the state a reviewer is actually being asked to assess.
 3. Make each brief self-contained: goal, constraints, paths/lines, allowed edits,
    validation owner and expected evidence. Preserve a user-directed specialist
-   request verbatim, separate from the caller's interpretation.
+   request verbatim, separate from the caller's interpretation. A preliminary
+   investigation names its sources and returns only the facts, gaps and
+   references the next task needs; broaden it only for a concrete gap or when
+   requested.
 4. Keep each returned session ID and continue only independent work. Submission
    is not completion; use native completion delivery rather than polling.
 5. Inspect results/artifacts against the request. Missing scope and out-of-scope
@@ -51,6 +54,12 @@ For delegated work:
 6. Reconcile every writer before final checks. Lanes run focused checks; final
    verification runs once at the settled state, proportionate to risk. Require
    commands, exit statuses, evidence and explicit skips; revalidate after edits.
+   Every check stays within the task's write scope, including one the task allows
+   to create temporary files. When extra files are forbidden, the brief carries a
+   write-free method: run executable checks inline against the real artifact with
+   the installed runtime, and compare existing contents or listings before and
+   after. Neither the parent nor the child creates files for execution or proof;
+   if that is impossible, report the gap rather than authorize a path.
 
 Oracle and Council reviews are for material risk, unresolved uncertainty or
 high-cost judgment, not an automatic extra lane on every task. Role-specific

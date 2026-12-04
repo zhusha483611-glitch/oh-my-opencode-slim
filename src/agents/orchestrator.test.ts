@@ -34,9 +34,16 @@ describe('orchestrator prompt', () => {
       'commands, exit statuses',
       'Summaries are claims, not evidence',
       'same child',
+      "Keep your checks and delegated checks within the task's write scope",
+      'put a write-free method in the brief',
+      'executable checks inline against the real artifact',
+      'compare existing contents or listings before and after',
     ]) {
       expect(prompt).toContain(policy);
     }
+    expect(prompt).toMatch(
+      /Neither\s+you nor the child may create files for execution or proof/,
+    );
     for (const duplicate of [
       '<Agents>',
       'Skills:',
